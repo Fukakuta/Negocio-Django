@@ -6,16 +6,16 @@
     <title>{% block title %}Mi Negocio{% endblock %}</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: Arial, sans-serif; background: background: #FFF8E7; color: #3B2A20;; }
+        body { font-family: Arial, sans-serif; background: #f4f6f8; color: #333; }
         header {
-            background: #800020; color: #fff; padding: 15px 30px;
+            background: #1e293b; color: #fff; padding: 15px 30px;
             display: flex; justify-content: space-between; align-items: center;
         }
         header h1 { font-size: 22px; }
         header nav a {
             color: #fff; text-decoration: none; margin-left: 20px; font-weight: bold;
         }
-        header nav a:hover { color: #F4C542; }
+        header nav a:hover { color: #38bdf8; }
         .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
         .card {
             background: #fff; border-radius: 8px; padding: 20px;
@@ -26,29 +26,28 @@
             text-decoration: none; color: #fff; font-weight: bold; border: none;
             cursor: pointer; font-size: 14px; margin: 2px;
         }
-        .btn-primary { background: #D93A5A; }
-        .btn-success { background: #27864A; }
-        .btn-danger { background: #C62828; }
-        .btn-warning { background: #B7791F; }
-        .btn-secondary { background: #6B5B53; }
+        .btn-primary { background: #2563eb; }
+        .btn-success { background: #16a34a; }
+        .btn-danger { background: #dc2626; }
+        .btn-warning { background: #d97706; }
+        .btn-secondary { background: #64748b; }
         .btn:hover { opacity: 0.9; }
         table { width: 100%; border-collapse: collapse; margin-top: 15px; }
         th, td { padding: 10px; text-align: left; border-bottom: 1px solid #e2e8f0; }
-        th { background: #F4E5BB; }
+        th { background: #f1f5f9; }
         .messages { list-style: none; margin-bottom: 15px; }
         .messages li { padding: 10px; border-radius: 6px; margin-bottom: 8px; }
-        .messages .success { background: #E2F4E8; color: #176B37; }
-        .messages .error { background: #FCE4E4; color: #990000; }
-        footer { text-align: center; padding: 20px; color: #6B5B53; font-size: 13px; }
+        .messages .success { background: #dcfce7; color: #166534; }
+        .messages .error { background: #fee2e2; color: #991b1b; }
+        footer { text-align: center; padding: 20px; color: #64748b; font-size: 13px; }
 
         .form-control {
-            width: 100%; padding: 10px; margin-bottom: 12px;
-            border: 1px solid #D8C9B8; border-radius: 6px; font-size: 14px;
+        width: 100%; padding: 10px; margin-bottom: 12px;
+        border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px;
         }
         .form-check-input { margin-right: 8px; }
         form label { font-weight: bold; display: block; margin-bottom: 4px; }
         form p { margin-bottom: 12px; }
-
     </style>
 </head>
 <body>
